@@ -87,7 +87,10 @@ Co-authored with **Sumitkumar Tripathi** and **Kanojia Mahendra**.
 <br/><br/>
 
 **Data Analysis & Visualization**  
-<img src="https://skillicons.dev/icons?i=numpy,pandas,matplotlib" alt="Data analysis tools" />
+<img src="https://img.shields.io/badge/NumPy-013243?style=flat-square&logo=numpy&logoColor=white" alt="NumPy" />
+<img src="https://img.shields.io/badge/Pandas-150458?style=flat-square&logo=pandas&logoColor=white" alt="Pandas" />
+<img src="https://img.shields.io/badge/Matplotlib-ffffff?style=flat-square&logo=plotly&logoColor=black" alt="Matplotlib" />
+<img src="https://img.shields.io/badge/Seaborn-4C72B0?style=flat-square&logo=python&logoColor=white" alt="Seaborn" />
 
 <br/><br/>
 
@@ -114,7 +117,9 @@ Co-authored with **Sumitkumar Tripathi** and **Kanojia Mahendra**.
 <br/>
 
 <div align="center">
-  <img src="https://github-readme-activity-graph.vercel.app/graph?username=SakshamSharma2006&bg_color=0d1117&color=00eaff&line=ff2a6d&point=ffffff&area=true&hide_border=true" width="95%" alt="Contribution activity graph" />
+  <a href="https://github.com/SakshamSharma2006">
+    <img src="https://raw.githubusercontent.com/SakshamSharma2006/SakshamSharma2006/main/profile-3d-contrib/profile-night-rainbow.svg" width="95%" alt="GitHub 3D contribution graph" />
+  </a>
 </div>
 
 <br/>
