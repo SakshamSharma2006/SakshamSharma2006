@@ -23,12 +23,12 @@
 
 I'm **Saksham Sharma**, an M.Sc. Data Science student at **NMIMS, Mumbai**, and a BSc Information Technology graduate. I enjoy working across the data science workflow — from exploring datasets and building machine learning models to evaluating them and turning them into practical applications.
 
-- 🎓 Pursuing **M.Sc. Data Science at NMIMS, Mumbai**
-- ✅ Completed **BSc Information Technology** at Sheth L.U. Jhaveri & Sir M.V. College (MVLU)
-- 🔬 Interested in machine learning, deep learning, time-series forecasting, and applied NLP
-- 🧠 Building projects with Python, data analysis, neural networks, and interactive tools
-- 📄 Co-authored research on CNN- and MFCC-based real-time music genre classification
-- 📫 Reach me at **[bscit.saksham@gmail.com](mailto:bscit.saksham@gmail.com)**
+-  Pursuing **M.Sc. Data Science at NMIMS, Mumbai**
+-  Completed **BSc Information Technology** at Sheth L.U. Jhaveri & Sir M.V. College (MVLU)
+-  Interested in machine learning, deep learning, time-series forecasting, and applied NLP
+-  Building projects with Python, data analysis, neural networks, and interactive tools
+-  Co-authored research on CNN- and MFCC-based real-time music genre classification
+-  Reach me at **[bscit.saksham@gmail.com](mailto:bscit.saksham@gmail.com)**
 
 <br clear="right"/>
 
